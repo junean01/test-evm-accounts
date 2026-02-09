@@ -1,0 +1,11 @@
+# Global Project Rules
+- **Environment**: Next.js 14+ (App Router), TypeScript (Strict Mode).
+- **Core Taboos**: 
+  - NO `any`. Use precise types or generics.
+  - NO direct `window.ethereum`. Use `wagmi` hooks exclusively.
+  - NO hardcoded strings. All UI text must use `@lingui/macro`.
+- **Component Pattern**: 
+  - Functional components with Shadcn/UI (Radix UI) + Tailwind.
+  - Separate Business Logic (Hooks) from View (Components).
+  - Each file should have only one component; multiple components and code stacking are prohibited.
+- **Naming**: Contracts in PascalCase, Types/Interfaces prefixed with `I`, Hooks prefixed with `use`.
